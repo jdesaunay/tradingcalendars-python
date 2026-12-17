@@ -10,6 +10,8 @@ Installs as `tradingcalendars-client`, imports as `tradingcalendars`.
 
 ## 0.2.0 (2026-11-07)
 
+Never tagged in git: there is no `v0.2.0` tag; the release on PyPI is the record.
+
 - Added `adjust_date` and `adjust_date_details`: move a date to a business day with a
   business day convention.
 - Added `schedule` and `schedule_details`: adjusted cash-flow schedules (stubs, end of
