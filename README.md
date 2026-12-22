@@ -4,7 +4,7 @@ Python client for the [TradingCalendars.com](https://tradingcalendars.com) API: 
 FX value dates, T+N settlement dates and holidays** for FX markets, currency clearing, bank holidays, payment
 systems (TARGET2, Fedwire, CHAPS…) and stock exchanges, including half days and early closes.
 
-- 50 currencies, 69 financial centres, 29 payment systems, 61 exchanges ([coverage](https://tradingcalendars.com/coverage))
+- 50 currencies, 68 financial centres, 29 payment systems, 63 exchanges ([coverage](https://tradingcalendars.com/coverage))
 - Maintained from official sources, past and future years
 - Standard library only, Python 3.10+
 - Installs as `tradingcalendars-client`, imports as `tradingcalendars`
@@ -16,6 +16,23 @@ pip install tradingcalendars-client
 ```
 
 Get a free API key (a minute, no card): https://tradingcalendars.com/signup?ref=pypi
+
+## What it answers
+
+- **Stock exchange holidays and early closes** for the NYSE, London, Tokyo and
+  60 more exchanges, keyed by MIC (`XNYS.TRADE`, `XLON.TRADE`, `XTKS.TRADE`),
+  with the local closing time of each half day and separate settlement
+  calendars.
+- **Business days with bank holidays in many countries**: add or count
+  business days on the bank holidays of 68 financial centres, and on
+  currency, payment system and exchange calendars. Pass several calendars and
+  a day counts only when all of them are open.
+- **FX value dates and payment systems**: spot and forward value dates on
+  both currencies' holidays; TARGET2, Fedwire, CHAPS and 26 more payment
+  systems.
+
+For most calendars, our dates are checked against the issuer's own list:
+https://tradingcalendars.com/how-we-verify
 
 ## Quick start
 
