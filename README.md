@@ -5,7 +5,7 @@ FX value dates, T+N settlement dates and holidays** for FX markets, currency cle
 systems (TARGET2, Fedwire, CHAPS…) and stock exchanges, including half days and early closes.
 
 - 50 currencies, 68 financial centres, 29 payment systems, 63 exchanges ([coverage](https://tradingcalendars.com/coverage))
-- Maintained from official sources, past and future years
+- Past and future years; dates not yet confirmed are marked as estimated
 - Standard library only, Python 3.10+
 - Installs as `tradingcalendars-client`, imports as `tradingcalendars`
 
@@ -31,8 +31,8 @@ Get a free API key (a minute, no card): https://tradingcalendars.com/signup?ref=
   both currencies' holidays; TARGET2, Fedwire, CHAPS and 26 more payment
   systems.
 
-For most calendars, our dates are checked against the issuer's own list:
-https://tradingcalendars.com/how-we-verify
+For most calendars, our dates are checked against an official list.
+How we verify: https://tradingcalendars.com/how-we-verify
 
 ## Quick start
 
