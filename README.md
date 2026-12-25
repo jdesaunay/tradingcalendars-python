@@ -152,7 +152,7 @@ what to do next.
 ## Also available
 
 - REST API reference: https://tradingcalendars.com/documentation
-- MCP server for Claude, ChatGPT and Cursor: https://tradingcalendars.com/mcp
+- MCP server for Claude, ChatGPT and Grok Build (formerly Cursor): https://tradingcalendars.com/mcp
 - Calendar subscriptions (Google Calendar, Outlook, Apple): a "Subscribe" box on every
   calendar page, e.g. https://tradingcalendars.com/calendars/XNYS.TRADE
 
